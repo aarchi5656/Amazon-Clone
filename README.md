@@ -19,8 +19,7 @@ A responsive Amazon homepage clone built using HTML and CSS.
 ## 📸 Preview
 ## 📸 Preview
 
-![Amazon Clone](preview.png)
-
+![Amazon Clone](projectamzon/preview.png)
 ## 👩‍💻 Author
 
 **Aarchi Sharma**
