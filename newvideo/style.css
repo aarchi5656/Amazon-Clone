@@ -1,0 +1,15 @@
+div{
+    height: 100px;
+    width: 100px;
+    border-radius: 10px;
+    border: 2px solid brown;
+    background-color: bisque;
+    padding-left: 20px;
+   /* border-width: 2px;
+    border-style: dotted;
+    border-color: blue;
+    background-color: aquamarine;
+    text-align: left;*/
+
+   /* margin-bottom: 200px;*/
+}

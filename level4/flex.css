@@ -1,0 +1,30 @@
+div{
+    height: 50px;
+    width: 50px;
+    display: inline-block;
+    border: 2px solid black;
+}
+    
+    
+#container{
+    width: 400px;
+    height: 200px;
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-end;
+}
+#box1{
+    background-color: black;
+}
+#box2{
+    background-color: blueviolet;
+}
+#box3{
+    background-color: aquamarine;
+}
+#box4{
+    background-color: blue;
+}
+#box5{
+    background-color: brown;
+}

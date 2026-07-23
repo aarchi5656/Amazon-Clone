@@ -1,0 +1,29 @@
+div{
+    height: 100px;
+    width: 100px;
+    background-color: black;
+    border: 2px solid black;
+   display: inline-flex;
+  
+    
+
+   
+}
+#box1{
+    position : static;
+}
+#box2{
+   
+    background-color: white;
+    position: relative;
+  right: 4px;
+    
+}
+#box3{
+    position: absolute;
+    bottom: 1px;
+}
+
+#box4{
+    background-color: white;
+}

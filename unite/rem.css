@@ -1,0 +1,12 @@
+#box1{
+    font-size: 10px;
+    background-color: aqua;
+    height: 20px;
+    width: 80px;
+}
+#box2{
+    font-size: 4em;
+    background-color: brown;
+    width: 4rem;
+
+}

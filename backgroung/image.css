@@ -1,0 +1,12 @@
+div{
+    height: 100px;
+    width: 100px;
+    display: inline-block;
+    border-color: black;
+    background-color: blueviolet;
+   
+}
+body{
+    background-image: url("image.jpg.avif");
+    background-size: auto;
+}
