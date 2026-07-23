@@ -17,7 +17,6 @@ A responsive Amazon homepage clone built using HTML and CSS.
 - CSS3
 
 ## 📸 Preview
-## 📸 Preview
 
 ![Amazon Clone](projectamzon/preview.png)
 ## 👩‍💻 Author
